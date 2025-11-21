@@ -8,6 +8,7 @@ import Students from './components/Students';
 function App() {
   return (
     <div>
+      <h1>afl,aafa</h1>
       <Navbar/>
       <Routes>
         <Route path='/students' element={<Students/>}/>
